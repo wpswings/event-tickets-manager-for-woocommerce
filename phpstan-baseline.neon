@@ -1,0 +1,1309 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: Demo/wps-etmfw-mail-html-content-1.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: Demo/wps-etmfw-mail-html-content-2.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: Demo/wps-etmfw-mail-html-content-3.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: Demo/wps-etmfw-mail-html-content-4.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 3
+			path: Demo/wps-etmfw-mail-html-content-5.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 2
+			path: Demo/wps-etmfw-mail-html-content-6.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 3
+			path: Demo/wps-etmfw-mail-html-content-7.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: Demo/wps-etmfw-mail-html-content.php
+
+		-
+			message: '#^Call to an undefined method WC_Order_Item\:\:get_product\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Call to method custom_orders_table_usage_is_enabled\(\) on an unknown class Automattic\\WooCommerce\\Internal\\DataStores\\Orders\\CustomOrdersTableController\.$#'
+			identifier: class.notFound
+			count: 2
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Cannot call method get\(\) on array\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Cannot call method get_id\(\) on object\|false\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Cannot call method is_main_query\(\) on array\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Cannot call method set\(\) on array\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Class Automattic\\WooCommerce\\Internal\\DataStores\\Orders\\CustomOrdersTableController not found\.$#'
+			identifier: class.notFound
+			count: 2
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_PATH not found\.$#'
+			identifier: constant.notFound
+			count: 10
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 29
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_VERSION not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Constant HTML_EMAIL_HEADERS not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Function esc_html invoked with 2 parameters, 1 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^If condition is always false\.$#'
+			identifier: if.alwaysFalse
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Loose comparison using \=\= between '''' and int\<1, max\> will always evaluate to false\.$#'
+			identifier: equal.alwaysFalse
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce_Admin\:\:etmfw_tab_requires_legacy_scripts\(\) is unused\.$#'
+			identifier: method.unused
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce_Admin\:\:etmfw_tab_requires_legacy_styles\(\) is unused\.$#'
+			identifier: method.unused
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Negated boolean expression is always false\.$#'
+			identifier: booleanNot.alwaysFalse
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^PHPDoc tag @return has invalid value \(\$order\.\)\: Unexpected token "\$order", expected type at offset 505 on line 14$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^PHPDoc tag @return has invalid value \(\$tabs\.\)\: Unexpected token "\$tabs", expected type at offset 152 on line 7$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#1 \$event_id of method Event_Tickets_Manager_For_Woocommerce_Admin\:\:convert_to_recurring_event\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#1 \$order of class WC_Order constructor expects int\|object, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#1 \$post_id of function delete_post_meta expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#1 \$post_id of function get_post_meta expects int, WC_Order given\.$#'
+			identifier: argument.type
+			count: 2
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#1 \$post_id of function get_post_meta expects int, string given\.$#'
+			identifier: argument.type
+			count: 2
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#1 \$str of function sanitize_text_field expects string, int\<0, max\> given\.$#'
+			identifier: argument.type
+			count: 2
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#1 \$text of function esc_html expects string, int\<1, max\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#1 \$value of method WC_Order\:\:set_billing_email\(\) expects string, array given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#1 \$value of method WC_Order\:\:set_billing_phone\(\) expects string, array given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#3 \$end_date of method Event_Tickets_Manager_For_Woocommerce_Admin\:\:convert_to_recurring_event\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#3 \$single of function get_post_meta expects bool, array given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#3 \$single of function get_post_meta expects bool, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#4 \$start_date of method Event_Tickets_Manager_For_Woocommerce_Admin\:\:convert_to_recurring_event\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#4 \$ver of function wp_register_script expects bool\|string\|null, int\<1, max\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#5 \$custom_meta_value of method Event_Tickets_Manager_For_Woocommerce_Admin\:\:wps_create_order_from_csv\(\) expects array, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#7 \$billing_email of method Event_Tickets_Manager_For_Woocommerce_Admin\:\:wps_create_order_from_csv\(\) expects array, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Parameter \#8 \$billing_phone of method Event_Tickets_Manager_For_Woocommerce_Admin\:\:wps_create_order_from_csv\(\) expects array, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Variable \$etmfw_button_index in isset\(\) always exists and is not nullable\.$#'
+			identifier: isset.variable
+			count: 2
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Variable \$is_home might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Variable \$product in empty\(\) always exists and is not falsy\.$#'
+			identifier: empty.variable
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Variable \$wps_event_product_id in isset\(\) always exists and is not nullable\.$#'
+			identifier: isset.variable
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Variable \$wps_formatted_end_date might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Variable \$wps_formatted_start_date might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-admin.php
+
+		-
+			message: '#^Call to an undefined method WC_Order_Item\:\:get_product\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-sales-dashboard.php
+
+		-
+			message: '#^Call to an undefined method WC_Order_Item\:\:get_total\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-sales-dashboard.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: admin/class-event-tickets-manager-for-woocommerce-sales-dashboard.php
+
+		-
+			message: '#^Call to an undefined method WC_Order_Item\:\:get_product\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-events-info.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 6
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-events-info.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_UPLOAD_URL not found\.$#'
+			identifier: constant.notFound
+			count: 4
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-events-info.php
+
+		-
+			message: '#^Function esc_html invoked with 2 parameters, 1 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-events-info.php
+
+		-
+			message: '#^Function wp_trash_post invoked with 2 parameters, 0\-1 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-events-info.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce_Events_Info\:\:column_cb\(\) should return array but returns string\.$#'
+			identifier: return.type
+			count: 1
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-events-info.php
+
+		-
+			message: '#^Parameter \#1 \$args of method WP_List_Table\:\:set_pagination_args\(\) expects array\{total_items\?\: int, total_pages\?\: int, per_page\?\: int\}, array\{total_items\: int\<0, max\>, per_page\: 10, total_pages\: float\<0\.0, max\>\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-events-info.php
+
+		-
+			message: '#^Parameter \#1 \$post_id of function get_post_meta expects int, WC_Order given\.$#'
+			identifier: argument.type
+			count: 5
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-events-info.php
+
+		-
+			message: '#^Parameter \#1 \$which \(array\) of method Event_Tickets_Manager_For_Woocommerce_Events_Info\:\:extra_tablenav\(\) should be compatible with parameter \$which \(''bottom''\|''top''\) of method WP_List_Table\:\:extra_tablenav\(\)$#'
+			identifier: method.childParameterType
+			count: 1
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-events-info.php
+
+		-
+			message: '#^Variable \$product in empty\(\) always exists and is not falsy\.$#'
+			identifier: empty.variable
+			count: 2
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-events-info.php
+
+		-
+			message: '#^Variable \$ticket_status might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-events-info.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-recurring-events-info.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce_Recurring_Events_Info\:\:column_cb\(\) should return array but returns string\.$#'
+			identifier: return.type
+			count: 1
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-recurring-events-info.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce_Recurring_Events_Info\:\:column_wps_recurring_title\(\) should return array but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-recurring-events-info.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce_Recurring_Events_Info\:\:column_wps_recurring_title\(\) should return array but returns string\.$#'
+			identifier: return.type
+			count: 1
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-recurring-events-info.php
+
+		-
+			message: '#^Parameter \#1 \$args of method WP_List_Table\:\:set_pagination_args\(\) expects array\{total_items\?\: int, total_pages\?\: int, per_page\?\: int\}, array\{total_items\: int\<0, max\>, per_page\: 10, total_pages\: float\<0\.0, max\>\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-recurring-events-info.php
+
+		-
+			message: '#^Parameter \#1 \$which \(array\) of method Event_Tickets_Manager_For_Woocommerce_Recurring_Events_Info\:\:extra_tablenav\(\) should be compatible with parameter \$which \(''bottom''\|''top''\) of method WP_List_Table\:\:extra_tablenav\(\)$#'
+			identifier: method.childParameterType
+			count: 1
+			path: admin/partials/class-event-tickets-manager-for-woocommerce-recurring-events-info.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_PATH not found\.$#'
+			identifier: constant.notFound
+			count: 2
+			path: admin/partials/event-tickets-manager-for-woocommerce-admin-dashboard.php
+
+		-
+			message: '#^Ternary operator condition is always false\.$#'
+			identifier: ternary.alwaysFalse
+			count: 1
+			path: admin/partials/event-tickets-manager-for-woocommerce-admin-dashboard.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 7
+			path: admin/partials/event-tickets-manager-for-woocommerce-overview.php
+
+		-
+			message: '#^Call to function is_array\(\) with array\<mixed\> will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 2
+			path: admin/partials/event-tickets-manager-for-woocommerce-system-status.php
+
+		-
+			message: '#^Variable \$wp_key in isset\(\) always exists and is not nullable\.$#'
+			identifier: isset.variable
+			count: 1
+			path: admin/partials/event-tickets-manager-for-woocommerce-system-status.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_PATH not found\.$#'
+			identifier: constant.notFound
+			count: 8
+			path: admin/partials/event-tickets-manager-for-woocommerce-ticket-layout-setting.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 9
+			path: admin/partials/event-tickets-manager-for-woocommerce-ticket-layout-setting.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_PATH not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: emails/class-wps-etmfw-emails-notification.php
+
+		-
+			message: '#^Variable \$email_content might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: emails/templates/plain/wps-etmfw-email-notification-template.php
+
+		-
+			message: '#^Variable \$email might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: emails/templates/wps-etmfw-email-notification-template.php
+
+		-
+			message: '#^Variable \$email_content might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: emails/templates/wps-etmfw-email-notification-template.php
+
+		-
+			message: '#^Variable \$product_id might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: emails/templates/wps-etmfw-mail-html-content-4.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 2
+			path: emails/templates/wps-etmfw-mail-html-content-5.php
+
+		-
+			message: '#^Variable \$product_id might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: emails/templates/wps-etmfw-mail-html-content-5.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: emails/templates/wps-etmfw-mail-html-content-6.php
+
+		-
+			message: '#^Variable \$product_id might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: emails/templates/wps-etmfw-mail-html-content-6.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: emails/templates/wps-etmfw-mail-html-content-7.php
+
+		-
+			message: '#^Variable \$product_id might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: emails/templates/wps-etmfw-mail-html-content-7.php
+
+		-
+			message: '#^Variable \$product_id might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: emails/templates/wps-etmfw-mail-html-content.php
+
+		-
+			message: '#^Variable \$wps_etmfw_body_text_color might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: emails/templates/wps-etmfw-mail-html-content.php
+
+		-
+			message: '#^Parameter \#2 \$callback of function register_activation_hook expects callable\(bool\)\: void, ''wps_etmfw_create…'' given\.$#'
+			identifier: argument.type
+			count: 1
+			path: event-tickets-manager-for-woocommerce.php
+
+		-
+			message: '#^Parameter \#2 \$value of function event_tickets_manager_for_woocommerce_constants expects string, array\<int, string\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: event-tickets-manager-for-woocommerce.php
+
+		-
+			message: '#^Parameter \#3 \$single of function get_post_meta expects bool, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: event-tickets-manager-for-woocommerce.php
+
+		-
+			message: '#^Undefined variable\: \$network_wide$#'
+			identifier: variable.undefined
+			count: 1
+			path: event-tickets-manager-for-woocommerce.php
+
+		-
+			message: '#^Variable \$pagescreen might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: event-tickets-manager-for-woocommerce.php
+
+		-
+			message: '#^Call to function is_array\(\) with non\-empty\-list\<array\{name\: array\|string, value\: mixed\}\> will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Cannot unset offset ''wps\-etmfw\-show…'' on non\-empty\-list\<array\{name\: array\<string\>\|string, value\: mixed\}\>\.$#'
+			identifier: unset.offset
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_PATH not found\.$#'
+			identifier: constant.notFound
+			count: 2
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 11
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce_Onboarding_Steps\:\:get_instance\(\) has invalid return type Onboarding\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Negated boolean expression is always true\.$#'
+			identifier: booleanNot.alwaysTrue
+			count: 2
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Offset ''name'' on array\{name\: array\|string, value\: mixed\} in isset\(\) always exists and is not nullable\.$#'
+			identifier: isset.offset
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^PHPDoc tag @var has invalid value \(\$_instance object of onboarding\.\)\: Unexpected token "\$_instance", expected type at offset 74 on line 5$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Parameter \#1 \$stack of function array_push expects array, bool given\.$#'
+			identifier: argument.type
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Parameter \#1 \$submission of method Event_Tickets_Manager_For_Woocommerce_Onboarding_Steps\:\:wps_etmfw_handle_form_submission_for_hubspot\(\) expects bool, list\<array\<string, mixed\>\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Parameter \#2 \$post_params of method Event_Tickets_Manager_For_Woocommerce_Onboarding_Steps\:\:wps_etmfw_hic_post\(\) expects array, string\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Parameter \#3 \$headers of method Event_Tickets_Manager_For_Woocommerce_Onboarding_Steps\:\:wps_etmfw_hic_post\(\) expects array, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Parameter \#4 \$ver of function wp_enqueue_script expects bool\|string\|null, int\<1, max\> given\.$#'
+			identifier: argument.type
+			count: 4
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Parameter \#4 \$ver of function wp_enqueue_style expects bool\|string\|null, int\<1, max\> given\.$#'
+			identifier: argument.type
+			count: 6
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Variable \$action_type in empty\(\) always exists and is not falsy\.$#'
+			identifier: empty.variable
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Variable \$current_user_email might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: includes/class-event-tickets-manager-for-woocommerce-onboarding-steps.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_PATH not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce.php
+
+		-
+			message: '#^Default value of the parameter \#1 \$etmfw_components \(array\) of method Event_Tickets_Manager_For_Woocommerce\:\:wps_etmfw_plug_generate_html\(\) is incompatible with type string\.$#'
+			identifier: parameter.defaultValue
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce.php
+
+		-
+			message: '#^Loose comparison using \=\= between 8 and 8 will always evaluate to true\.$#'
+			identifier: equal.alwaysTrue
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce\:\:etmfw_get_onboard\(\) has invalid return type Event_Tickets_Manager_For_Woocommerce_Onboard\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce\:\:etmfw_get_onboard\(\) should return Event_Tickets_Manager_For_Woocommerce_Onboard but returns string\.$#'
+			identifier: return.type
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce.php
+
+		-
+			message: '#^Undefined variable\: \$t_component$#'
+			identifier: variable.undefined
+			count: 1
+			path: includes/class-event-tickets-manager-for-woocommerce.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_PATH not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: package/rest-api/class-event-tickets-manager-for-woocommerce-rest-api.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce_Rest_Api\:\:wps_etmfw_default_callback\(\) should return array but returns WP_Error\|WP_REST_Response\.$#'
+			identifier: return.type
+			count: 1
+			path: package/rest-api/class-event-tickets-manager-for-woocommerce-rest-api.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce_Rest_Api\:\:wps_etmfw_default_permission_check\(\) should return array but returns true\.$#'
+			identifier: return.type
+			count: 1
+			path: package/rest-api/class-event-tickets-manager-for-woocommerce-rest-api.php
+
+		-
+			message: '#^Parameter \#1 \$code of class WP_Error constructor expects int\|string, array given\.$#'
+			identifier: argument.type
+			count: 1
+			path: package/rest-api/class-event-tickets-manager-for-woocommerce-rest-api.php
+
+		-
+			message: '#^Cannot call method get_headers\(\) on array\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: package/rest-api/version1/class-event-tickets-manager-for-woocommerce-api-process.php
+
+		-
+			message: '#^Call to an undefined method WC_Email\:\:trigger\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Call to an undefined method WC_Order_Item\:\:get_product\(\)\.$#'
+			identifier: method.notFound
+			count: 3
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Call to an undefined method WC_Order_Item\:\:get_total\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Call to function is_array\(\) with non\-empty\-list\<array\{id\: mixed, event\: mixed, ticket_code\: mixed, status_slug\: ''checked\-in''\|''pending'', status_label\: mixed, price\: \(float\|int\), order_url\: mixed, download_url\: string, \.\.\.\}\> will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Cannot call method get_id\(\) on array\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Cannot call method get_items\(\) on array\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Cannot call method get_status\(\) on array\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_PATH not found\.$#'
+			identifier: constant.notFound
+			count: 17
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 17
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_UPLOAD_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 5
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_UPLOAD_URL not found\.$#'
+			identifier: constant.notFound
+			count: 5
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Default value of the parameter \#1 \$content \(string\) of method Event_Tickets_Manager_For_Woocommerce_Public\:\:wps_custom_html_part_callback\(\) is incompatible with type array\.$#'
+			identifier: parameter.defaultValue
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Expression on left side of \?\? is not nullable\.$#'
+			identifier: nullCoalesce.expr
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^If condition is always false\.$#'
+			identifier: if.alwaysFalse
+			count: 2
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce_Public\:\:wps_etmfw_cart_item_data\(\) should return array but empty return statement found\.$#'
+			identifier: return.empty
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce_Public\:\:wps_etmfw_get_product_type\(\) should return string but return statement is missing\.$#'
+			identifier: return.missing
+			count: 2
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Method Event_Tickets_Manager_For_Woocommerce_Public\:\:wps_etmfwp_generate_bar_code_callback\(\) should return string but return statement is missing\.$#'
+			identifier: return.missing
+			count: 2
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^PHPDoc tag @return has invalid value \(\$types\.\)\: Unexpected token "\$types", expected type at offset 177 on line 7$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^PHPDoc tag @return has invalid value \(string\.\)\: Unexpected token "\.", expected TOKEN_HORIZONTAL_WS at offset 101 on line 5$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^PHPDoc tag @return has invalid value \(string\.\)\: Unexpected token "\.", expected TOKEN_HORIZONTAL_WS at offset 105 on line 5$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^PHPDoc tag @return has invalid value \(string\.\)\: Unexpected token "\.", expected TOKEN_HORIZONTAL_WS at offset 92 on line 5$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#1 \$attachment_id of function wp_get_attachment_image_url expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#1 \$content of method Event_Tickets_Manager_For_Woocommerce_Public\:\:wps_custom_html_part_callback\(\) expects array, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#1 \$date of method Event_Tickets_Manager_For_Woocommerce_Public\:\:wps_etmfw_get_gmt_offset_seconds\(\) expects string\|null, \(int\|false\) given\.$#'
+			identifier: argument.type
+			count: 2
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#1 \$post of function get_the_title expects int\|WP_Post, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#1 \$post_id of function get_post_meta expects int, string given\.$#'
+			identifier: argument.type
+			count: 5
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#1 \$post_id of function update_post_meta expects int, string given\.$#'
+			identifier: argument.type
+			count: 4
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#1 \$text of function esc_attr expects string, int\<0, max\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#1 \$text of function esc_html expects string, int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#1 \$text of function esc_html expects string, int\<0, max\> given\.$#'
+			identifier: argument.type
+			count: 6
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#2 \$timestamp of function gmdate expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#2 \$value of function wc_get_endpoint_url expects string, int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#3 \$order_id of method Event_Tickets_Manager_For_Woocommerce_Public\:\:wps_etmfw_generate_ticket_pdf\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 2
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#3 \$order_id of method Event_Tickets_Manager_For_Woocommerce_Public\:\:wps_etmfw_get_html_content\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 2
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#4 \$attachments of method Event_Tickets_Manager_For_Woocommerce_Public\:\:wps_etmfw_send_ticket_mail_shared\(\) expects array, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Parameter \#5 \$product_id of method Event_Tickets_Manager_For_Woocommerce_Public\:\:wps_etmfw_get_html_content\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Property WooCommerce\:\:\$cart \(WC_Cart\) in empty\(\) is not falsy\.$#'
+			identifier: empty.property
+			count: 2
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Property WooCommerce\:\:\$cart \(WC_Cart\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 3
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Result of && is always true\.$#'
+			identifier: booleanAnd.alwaysTrue
+			count: 2
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Result of \|\| is always true\.$#'
+			identifier: booleanOr.alwaysTrue
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Strict comparison using \!\=\= between ''6'' and mixed~\(0\|0\.0\|6\|6\.0\|7\|7\.0\|8\|8\.0\|''''\|''0''\|''6''\|''7''\|''8''\|array\{\}\|bool\|null\) will always evaluate to true\.$#'
+			identifier: notIdentical.alwaysTrue
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Strict comparison using \!\=\= between ''7'' and mixed~\(0\|0\.0\|6\|6\.0\|7\|7\.0\|8\|8\.0\|''''\|''0''\|''6''\|''7''\|''8''\|array\{\}\|bool\|null\) will always evaluate to true\.$#'
+			identifier: notIdentical.alwaysTrue
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Strict comparison using \!\=\= between ''8'' and mixed~\(0\|0\.0\|6\|6\.0\|7\|7\.0\|8\|8\.0\|''''\|''0''\|''6''\|''7''\|''8''\|array\{\}\|bool\|null\) will always evaluate to true\.$#'
+			identifier: notIdentical.alwaysTrue
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Variable \$current_ticket_order_id might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Variable \$end might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Variable \$image might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Variable \$item_id might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Variable \$item_meta might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Variable \$product in isset\(\) always exists and is not nullable\.$#'
+			identifier: isset.variable
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Variable \$start might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Variable \$venue might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Variable \$wps_assignee_mail might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Variable \$wps_etmfw_mail_template_data might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Variable \$wps_etmfw_qr_size might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Variable \$wps_is_tranfered might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: public/class-event-tickets-manager-for-woocommerce-public.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 4
+			path: public/partials/event-all-listing-public-display.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_PATH not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: templates/backend/event-tickets-manager-for-woocommerce-add-ticket-dynamic-fields.php
+
+		-
+			message: '#^Loose comparison using \!\= between 1 and 1 will always evaluate to false\.$#'
+			identifier: notEqual.alwaysFalse
+			count: 1
+			path: templates/backend/event-tickets-manager-for-woocommerce-add-ticket-dynamic-fields.php
+
+		-
+			message: '#^Variable \$this might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: templates/backend/event-tickets-manager-for-woocommerce-add-ticket-dynamic-fields.php
+
+		-
+			message: '#^Variable \$wps_etmfw_field_data might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: templates/backend/event-tickets-manager-for-woocommerce-add-ticket-dynamic-fields.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: templates/backend/event-tickets-manager-for-woocommerce-api-loader.php
+
+		-
+			message: '#^Call to function is_array\(\) with non\-empty\-array\<mixed\> will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: templates/backend/event-tickets-manager-for-woocommerce-recurring-event.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: templates/backend/event-tickets-manager-for-woocommerce-recurring-event.php
+
+		-
+			message: '#^Parameter \#3 \$single of function get_post_meta expects bool, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: templates/backend/event-tickets-manager-for-woocommerce-recurring-event.php
+
+		-
+			message: '#^Variable \$product_id might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: templates/backend/event-tickets-manager-for-woocommerce-recurring-event.php
+
+		-
+			message: '#^Variable \$wps_etmfw_product_array in empty\(\) always exists and is not falsy\.$#'
+			identifier: empty.variable
+			count: 2
+			path: templates/backend/event-tickets-manager-for-woocommerce-recurring-event.php
+
+		-
+			message: '#^Loose comparison using \!\= between 1 and 1 will always evaluate to false\.$#'
+			identifier: notEqual.alwaysFalse
+			count: 1
+			path: templates/backend/event-tickets-manager-for-woocommerce-user-type-product-price.php
+
+		-
+			message: '#^Variable \$product_id might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: templates/backend/event-tickets-manager-for-woocommerce-user-type-product-price.php
+
+		-
+			message: '#^Function esc_html invoked with 2 parameters, 1 required\.$#'
+			identifier: arguments.count
+			count: 6
+			path: templates/frontend/event-tickets-manager-for-woocommerce-additional-field-html.php
+
+		-
+			message: '#^Variable \$field_label might not be defined\.$#'
+			identifier: variable.undefined
+			count: 9
+			path: templates/frontend/event-tickets-manager-for-woocommerce-additional-field-html.php
+
+		-
+			message: '#^Variable \$mandatory might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: templates/frontend/event-tickets-manager-for-woocommerce-additional-field-html.php
+
+		-
+			message: '#^Variable \$required might not be defined\.$#'
+			identifier: variable.undefined
+			count: 7
+			path: templates/frontend/event-tickets-manager-for-woocommerce-additional-field-html.php
+
+		-
+			message: '#^Variable \$value might not be defined\.$#'
+			identifier: variable.undefined
+			count: 9
+			path: templates/frontend/event-tickets-manager-for-woocommerce-additional-field-html.php
+
+		-
+			message: '#^Constant EVENT_TICKETS_MANAGER_FOR_WOOCOMMERCE_DIR_URL not found\.$#'
+			identifier: constant.notFound
+			count: 3
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Function esc_html invoked with 2 parameters, 1 required\.$#'
+			identifier: arguments.count
+			count: 5
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Parameter \#1 \$text of function esc_attr expects string, int\<0, max\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Variable \$end_date might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Variable \$etmfw_event_venue_lat might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Variable \$etmfw_event_venue_lng might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Variable \$event_field_array might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Variable \$event_venue might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Variable \$product_id might not be defined\.$#'
+			identifier: variable.undefined
+			count: 10
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Variable \$start_date might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Variable \$this might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Variable \$wps_etmfw_dyn_address might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Variable \$wps_etmfw_dyn_contact might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Variable \$wps_etmfw_dyn_date might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Variable \$wps_etmfw_dyn_mail might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Variable \$wps_etmfw_dyn_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: templates/frontend/event-tickets-manager-for-woocommerce-before-atc-html.php
+
+		-
+			message: '#^Parameter \#1 \$text of function esc_html expects string, bool given\.$#'
+			identifier: argument.type
+			count: 2
+			path: templates/frontend/event-tickets-manager-for-woocommerce-view-ticket-html.php
+
+		-
+			message: '#^Unreachable statement \- code above always terminates\.$#'
+			identifier: deadCode.unreachable
+			count: 1
+			path: templates/frontend/event-tickets-manager-for-woocommerce-view-ticket-html.php
+
+		-
+			message: '#^Variable \$html_value might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: templates/frontend/event-tickets-manager-for-woocommerce-view-ticket-html.php
+
+		-
+			message: '#^Variable \$html_value_label might not be defined\.$#'
+			identifier: variable.undefined
+			count: 14
+			path: templates/frontend/event-tickets-manager-for-woocommerce-view-ticket-html.php
+
+		-
+			message: '#^Variable \$mandatory might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: templates/frontend/event-tickets-manager-for-woocommerce-view-ticket-html.php
+
+		-
+			message: '#^Variable \$required might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: templates/frontend/event-tickets-manager-for-woocommerce-view-ticket-html.php
+
+		-
+			message: '#^Variable \$user_data_value might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: templates/frontend/event-tickets-manager-for-woocommerce-view-ticket-html.php
